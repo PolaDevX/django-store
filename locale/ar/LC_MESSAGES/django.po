@@ -1,0 +1,76 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
+# This file is distributed under the same license as the PACKAGE package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: PACKAGE VERSION\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-04-05 13:59+0200\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Language: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=6; plural=n==0 ? 0 : n==1 ? 1 : n==2 ? 2 : n%100>=3 "
+"&& n%100<=10 ? 3 : n%100>=11 && n%100<=99 ? 4 : 5;\n"
+
+#: .\checkout\forms.py:21
+msgid "Pay Now"
+msgstr "ادفع الآن"
+
+#: .\checkout\models.py:7
+msgid "Pending"
+msgstr "قيد الانتظار"
+
+#: .\checkout\models.py:8
+msgid "Completed"
+msgstr "مكتمل"
+
+#: .\checkout\models.py:11
+msgid "Stripe"
+msgstr "شريط"
+
+#: .\checkout\models.py:12
+msgid "Paypal"
+msgstr "باي بال"
+
+#: .\checkout\views.py:64 .\checkout\views.py:87
+msgid "Please enter valid information"
+msgstr "يرجى إدخال معلومات صحيحة"
+
+#: .\templates\admin\store\order\change_form.html:8
+msgid "Customer"
+msgstr "عميل"
+
+#: .\templates\admin\store\order\change_form.html:17
+msgid "Email"
+msgstr "بريد إلكتروني"
+
+#: .\templates\admin\store\order\change_form.html:26
+msgid "Payment Method"
+msgstr "طريقة الدفع"
+
+#: .\templates\admin\store\order\change_form.html:35
+msgid "Amount"
+msgstr "كمية"
+
+#: .\templates\admin\store\order\change_form.html:44
+msgid "Date"
+msgstr "تاريخ"
+
+#: .\templates\admin\store\order\change_form.html:49
+msgid "Products"
+msgstr "منتجات"
+
+#: .\templates\admin\store\order\change_form.html:53
+msgid "Name"
+msgstr "اسم"
+
+#: .\templates\admin\store\order\change_form.html:54
+msgid "Price"
+msgstr "سعر"

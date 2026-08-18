@@ -1,0 +1,174 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
+# This file is distributed under the same license as the PACKAGE package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: PACKAGE VERSION\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-04-05 15:08+0200\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Language: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=6; plural=n==0 ? 0 : n==1 ? 1 : n==2 ? 2 : n%100>=3 "
+"&& n%100<=10 ? 3 : n%100>=11 && n%100<=99 ? 4 : 5;\n"
+#: .\store\models.py:19
+msgid "Category"
+msgstr ""
+
+#: .\store\models.py:20
+msgid "Categories"
+msgstr "فئات"
+
+#: .\store\models.py:32 .\store\templates\product.html:50
+msgid "Author"
+msgstr "مؤلف"
+
+#: .\store\models.py:33
+msgid "Authors"
+msgstr "المؤلفون"
+
+#: .\store\models.py:52
+msgid "Product"
+msgstr "منتج"
+
+#: .\store\models.py:53
+msgid "Products"
+msgstr "منتجات"
+
+#: .\store\models.py:72 .\store\templates\emails\order.html:74
+msgid "Order"
+msgstr "طلب"
+
+#: .\store\models.py:73
+msgid "Orders"
+msgstr "طلبات"
+
+#: .\store\models.py:93
+msgid "Slider"
+msgstr "شريط التمرير"
+
+#: .\store\models.py:94
+msgid "Sliders`"
+msgstr "أشرطة التمرير"
+
+#: .\store\templates\cart.html:30
+msgid "Your cart is empty"
+msgstr "سلة التسوق الخاصة بك فارغة"
+
+#: .\store\templates\cart.html:44 .\store\templates\emails\order.html:139
+msgid "Price"
+msgstr "سعر"
+
+#: .\store\templates\cart.html:48 .\store\templates\emails\order.html:178
+msgid "Total"
+msgstr "المجموع"
+
+#: .\store\templates\cart.html:55
+msgid "Processed to checkout"
+msgstr "تمت معالجة الطلب إلى صفحة الدفع"
+
+#: .\store\templates\category.html:16
+#: .\store\templates\partials\header_search.html:6
+msgid "All Categories"
+msgstr "جميع الفئات"
+
+#: .\store\templates\category.html:34
+msgid "We were not able to find any book."
+msgstr "لم نتمكن من العثور على أي كتاب."
+
+#: .\store\templates\category.html:44 .\store\templates\category.html:48
+msgid "Previous"
+msgstr "سابق"
+
+#: .\store\templates\category.html:53 .\store\templates\category.html:57
+msgid "Next"
+msgstr "التالي"
+
+#: .\store\templates\checkout.html:11
+msgid "Amount to pay"
+msgstr "المبلغ المطلوب دفعه"
+
+#: .\store\templates\checkout.html:17
+msgid "Your information"
+msgstr "معلوماتك"
+
+#: .\store\templates\checkout.html:24
+msgid "First Name"
+msgstr "الاسم الأول"
+
+#: .\store\templates\checkout.html:30
+msgid "Last Name"
+msgstr "اسم العائلة"
+
+#: .\store\templates\checkout.html:36
+msgid "Email"
+msgstr "بريد إلكتروني"
+
+#: .\store\templates\checkout.html:43
+msgid "Payment Method"
+msgstr "طريقة الدفع"
+
+#: .\store\templates\checkout.html:48
+msgid "Paypal"
+msgstr "باي بال"
+
+#: .\store\templates\checkout.html:56
+msgid "Credit Card"
+msgstr "بطاقة إئتمان"
+
+#: .\store\templates\checkout.html:68
+msgid "Pay Now"
+msgstr "ادفع الآن"
+
+#: .\store\templates\common\product_card.html:9
+#: .\store\templates\product.html:29
+msgid "Add to cart"
+msgstr "أضف إلى السلة"
+
+#: .\store\templates\common\product_card.html:10
+msgid "View"
+msgstr "منظر"
+
+#: .\store\templates\emails\order.html:50
+#: .\store\templates\partials\header.html:5
+msgid "App Name"
+msgstr "اسم التطبيق"
+
+#: .\store\templates\emails\order.html:60
+msgid "Customer"
+msgstr "عميل"
+
+#: .\store\templates\emails\order.html:88
+msgid "Date"
+msgstr "تاريخ"
+
+#: .\store\templates\emails\order.html:128
+msgid "Book"
+msgstr "كتاب"
+
+#: .\store\templates\partials\footer.html:5
+msgid "© 2026 Hsoub. All rights reserved."
+msgstr "© ٢٠٢٦ حسوب. جميع الحقوق محفوظة."
+
+#: .\store\templates\partials\header.html:15
+msgid "Cart"
+msgstr "عربة التسوق"
+
+#: .\store\templates\product.html:43
+msgid "Description"
+msgstr "وصف"
+
+#: .\store\views.py:78
+msgid "The product has been aded to your cart"
+msgstr "تمت إضافة المنتج إلى سلة التسوق الخاصة بك"
+
+#: .\store\views.py:97
+msgid "The product has been removed from your cart"
+msgstr "تمت إزالة المنتج من سلة التسوق الخاصة بك"

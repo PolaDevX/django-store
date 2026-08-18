@@ -1,6 +1,9 @@
 from django.shortcuts import render
-from . models import Product, Slider, Category
 from django.core.paginator import Paginator
+from . models import Product, Slider, Category, Cart
+from django.http import JsonResponse
+from django.utils.translation import gettext as _
+
 
 # Create your views here.
 
@@ -12,8 +15,9 @@ def index(request):
 
 
 def product(request, pid):
+    model = Product.objects.get(pk=pid)
     return render(
-        request, 'product.html'
+        request, 'product.html', {'product': model}
     )
 
 
@@ -52,6 +56,43 @@ def checkout(request):
 
 
 def checkout_complete(request):
+    Cart.objects.filter(session_id=request.session.session_key).delete()
     return render(
         request, 'checkout-complete.html'
     )
+
+def cart_add(request, pid):
+    if not request.session.session_key:
+        request.session.create()
+
+    session_id = request.session.session_key
+    cart_model = Cart.objects.filter(session_id=request.session.session_key).last()
+
+    if cart_model is None:
+        cart_model = Cart.objects.create(session_id=session_id, items=[pid])
+    elif pid not in cart_model.items:
+        cart_model.items.append(pid)
+        cart_model.save()
+
+    return JsonResponse({
+        'message': _('The product has been aded to your cart'),
+        'items_count': len(cart_model.items,)
+    })
+
+def cart_remove(request, pid):
+    session = request.session.session_key
+
+    if not session:
+        return JsonResponse({})
+    
+    cart_model = Cart.objects.filter(session=request.session.session_key).last()
+
+    if not cart_model:
+        return JsonResponse({})
+    
+    cart_model.items.remove(pid)
+    cart_model.save()
+
+    return JsonResponse({
+        'message': _('The product has been removed from your cart')
+    })
