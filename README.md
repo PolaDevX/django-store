@@ -49,7 +49,7 @@ PAYPAL_WEBHOOK_ID = your_paypal_webhook_id
 
 <h2>🔗 روابط هامة</h2>
 <ul>
-  <li><strong>النسخة الحية (Live Demo):</strong> <a href="لا يوجد الاَن" target="_blank">https://your-domain.com/</a></li>
+  <li><strong>النسخة الحية (Live Demo):</strong> <a href="لا يوجد الاَن" target="_blank">لا يوجد الاَن/</a></li>
 </ul>
 
 <h2> الميزات الرئيسية (Features)</h2>
