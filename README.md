@@ -49,7 +49,7 @@ PAYPAL_WEBHOOK_ID = your_paypal_webhook_id
 
 <h2>🔗 روابط هامة</h2>
 <ul>
-  <li><strong>النسخة الحية (Live Demo):</strong> <a href="https://your-domain.com/" target="_blank">https://your-domain.com/</a></li>
+  <li><strong>النسخة الحية (Live Demo):</strong> <a href="لا يوجد الاَن" target="_blank">https://your-domain.com/</a></li>
 </ul>
 
 <h2> الميزات الرئيسية (Features)</h2>
@@ -69,7 +69,7 @@ PAYPAL_WEBHOOK_ID = your_paypal_webhook_id
   <li><code>dashboard/</code>: لوحة التحكم والتقارير ومتابعة المبيعات.</li>
 </ul>
 
-<h2>💳 إعداد Webhook الخاص بـ Stripe</h2>
+<h2><img src="https://cdn.simpleicons.org/stripe/635BFF" width="28" height="28" alt="Stripe"> إعداد Webhook الخاص بـ Stripe</h2>
 <ul>
   <li><strong>محلياً:</strong> استخدم أداة Stripe CLI لتوجيه الأحداث:
     <code>stripe listen --forward-to localhost:8000/payments/stripe/webhook/</code>
@@ -78,7 +78,7 @@ PAYPAL_WEBHOOK_ID = your_paypal_webhook_id
   <li><strong>على الإنتاج:</strong> اربط رابط الـ Webhook الخاص بموقعك المنشور بلوحة تحكم Stripe مع تفعيل الحدث <code>checkout.session.completed</code>.</li>
 </ul>
 
-<h2>🅿️ إعداد Webhook الخاص بـ PayPal</h2>
+<h2><img src="https://cdn.simpleicons.org/paypal/00457C" width="28" height="28" alt="PayPal"> إعداد Webhook الخاص بـ PayPal</h2>
 <ul>
   <li><strong>محلياً:</strong> PayPal لا يستطيع الوصول إلى <code>localhost</code>، لذا استخدم أداة مثل ngrok لإنشاء رابط عام:
     <code>ngrok http 8000</code>
